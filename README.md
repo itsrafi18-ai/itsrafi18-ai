@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Rafii! 👋
 
-<!--
-**itsrafi18-ai/itsrafi18-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Civil Engineering Student at Sunway University
 
-Here are some ideas to get you started:
+💻 Beginner Programmer | Aspiring Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+I'm interested in programming, artificial intelligence, and modern technology. I'm currently learning programming and building projects to improve my technical skills.
+
+## Currently Learning
+- C Programming
+- Python
+- Git and GitHub
+- Artificial Intelligence
+
+## My Goals
+- Build useful programming projects.
+- Explore open-source development.
+- Improve my problem-solving skills.
+- Collaborate with other developers.
+
+Thanks for visiting my profile! 😊
